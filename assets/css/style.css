@@ -1053,6 +1053,13 @@ button { cursor: pointer; background: none; border: 0; }
 .gallery-item:hover::after { opacity: 1; transform: none; }
 .gallery-item--lightbox { cursor: zoom-in; }
 .g-tall { grid-row: span 2; }
+.g-wide { grid-column: span 2; }
+@media (min-width: 641px) and (max-width: 1080px) {
+  .g-wide { grid-column: span 3; }
+}
+@media (max-width: 480px) {
+  .g-wide { grid-row: span 1; }
+}
 
 body.gallery-lightbox-open { overflow: hidden; }
 .gallery-lightbox {

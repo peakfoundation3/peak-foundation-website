@@ -1,164 +1,194 @@
 [
   {
-    "src": "assets/img/gallery/peak-gallery-01.jpg",
-    "caption": "First of many fun Sundays",
-    "alt": "First of many fun Sundays \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260517134801.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260517134801.webp",
+    "caption": "Flower cards in the forest",
+    "alt": "Children sitting on a log hold up cards decorated with daisies.",
+    "tall": false
+  },
+  {
+    "src": "assets/img/gallery/img20261119154836.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20261119154836.webp",
+    "caption": "Sharing a laptop",
+    "alt": "Three children gather around a laptop on a wooden desk.",
     "tall": true
   },
   {
-    "src": "assets/img/gallery/peak-gallery-porch.jpg",
-    "caption": "Classes in the Panch",
-    "alt": "Children on a porch for class with a whiteboard \u2014 PEAK Foundation",
+    "src": "assets/img/gallery/img20260910162030.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260910162030.webp",
+    "caption": "Time to write",
+    "alt": "Children sit on a bench and on the floor, writing in their notebooks.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-02.jpg",
-    "caption": "Early days in the village",
-    "alt": "Early days in the village \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20261005151634.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20261005151634.webp",
+    "caption": "A classroom on the veranda",
+    "alt": "Children with schoolbags sit on a mat in the sunlit veranda.",
+    "tall": true
+  },
+  {
+    "src": "assets/img/gallery/img20260928145921.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260928145921.webp",
+    "caption": "Outside on a misty day",
+    "alt": "Children gather along the path between a pink building and a winding mountain road.",
+    "tall": true
+  },
+  {
+    "src": "assets/img/gallery/img20260913122115.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260913122115.webp",
+    "caption": "A find on our nature walk",
+    "alt": "A child in a red sweater holds up a large white mushroom.",
+    "tall": true
+  },
+  {
+    "src": "assets/img/gallery/img20260602173620.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260602173620.webp",
+    "caption": "Books held high",
+    "alt": "Children lift their books towards the camera beside a slate roof.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-03.jpg",
-    "caption": "Early days in the village",
-    "alt": "Early days in the village \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260517130905.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260517130905.webp",
+    "caption": "Games in the clearing",
+    "alt": "Children play together in a grassy clearing surrounded by tall trees.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-04.jpg",
-    "caption": "Early days in the village",
-    "alt": "Early days in the village \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260315144318.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260315144318.webp",
+    "caption": "Colours against the hills",
+    "alt": "Two hands hold up small drawings against a mountain backdrop.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-05.jpg",
-    "caption": "Early days in the village",
-    "alt": "Early days in the village \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260515172338.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260515172338.webp",
+    "caption": "Notes on the door",
+    "alt": "Colourful handwritten notes cover a glass panel in a wooden door.",
+    "tall": true
+  },
+  {
+    "src": "assets/img/gallery/img20260517132835.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260517132835.webp",
+    "caption": "Making a card in the meadow",
+    "alt": "A child sits among daisies with a small card and a green pen.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-06.jpg",
-    "caption": "Early days in the village",
-    "alt": "Early days in the village \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260517134834.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260517134834.webp",
+    "caption": "A handful of daisies",
+    "alt": "A hand holds a bunch of daisies over flower cards arranged on the grass.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-07.jpg",
-    "caption": "Meet our first changemakers",
-    "alt": "Meet our first changemakers \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260605090920.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260605090920.webp",
+    "caption": "Together in the hall",
+    "alt": "Children seated on a red mat and adults standing behind them pose for a group photo.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-08.jpg",
-    "caption": "Meet our first changemakers",
-    "alt": "Meet our first changemakers \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260608170728.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260608170728.webp",
+    "caption": "A lesson on the porch",
+    "alt": "A child stands in front of classmates on a porch with a whiteboard to one side.",
+    "tall": false,
+    "wide": true
+  },
+  {
+    "src": "assets/img/gallery/img20260607143043.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260607143043.webp",
+    "caption": "Drawing on the mat",
+    "alt": "Children use crayons to draw in open sketchbooks on a woven mat.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-09.jpg",
-    "caption": "Meet our first changemakers",
-    "alt": "Meet our first changemakers \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260607144021.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260607144021.webp",
+    "caption": "One screen, many learners",
+    "alt": "Children lean in to look at a laptop together.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-10.jpg",
-    "caption": "Meet our first changemakers",
-    "alt": "Meet our first changemakers \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260608171556.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260608171556.webp",
+    "caption": "Reading aloud",
+    "alt": "A child holds an open book in front of classmates seated by a wooden door.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-11.jpg",
-    "caption": "Meet our first changemakers",
-    "alt": "Meet our first changemakers \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260618162721.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260618162721.webp",
+    "caption": "Writing by the whiteboard",
+    "alt": "A child uses a concrete ledge as a desk beside a small whiteboard.",
+    "tall": true
+  },
+  {
+    "src": "assets/img/gallery/img20260705142057.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260705142057.webp",
+    "caption": "Showing our drawings",
+    "alt": "Children display drawings of flowers and trees with the mountains behind them.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-12.jpg",
-    "caption": "Meet our first changemakers",
-    "alt": "Meet our first changemakers \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img-20260807-wa0007.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img-20260807-wa0007.webp",
+    "caption": "A lesson in the village hall",
+    "alt": "A woman holds up two sheets of paper for children sitting on a red mat.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-13.jpg",
-    "caption": "Meet our first changemakers",
-    "alt": "Meet our first changemakers \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260821172259.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260821172259.webp",
+    "caption": "Taking a turn to speak",
+    "alt": "A child faces a group of classmates seated on a ledge overlooking village rooftops.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-14.jpg",
-    "caption": "Meet our first changemakers",
-    "alt": "Meet our first changemakers \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260903170553.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260903170553.webp",
+    "caption": "Circle time at the centre",
+    "alt": "A group of children sit in a circle with a woman in a pink room.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-15.jpg",
-    "caption": "Learning beyond the classroom",
-    "alt": "Learning beyond the classroom \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20260904180200.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20260904180200.webp",
+    "caption": "A room full of learners",
+    "alt": "Children sit together with notebooks near a chalkboard and a blue doorway.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-16.jpg",
-    "caption": "Yoga in the Panchayat hall",
-    "alt": "Yoga in the Panchayat hall \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20261005152348.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20261005152348.webp",
+    "caption": "Following the lesson",
+    "alt": "Children sit facing a teacher beside a pillar, with shoes lined up off the mat.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-17.jpg",
-    "caption": "Paint and read",
-    "alt": "Paint and read \u2014 PEAK Foundation, Chakrata",
+    "src": "assets/img/gallery/img20261015160548.webp",
+    "thumbnail": "assets/img/gallery/thumbs/img20261015160548.webp",
+    "caption": "Together in the afternoon sun",
+    "alt": "Children and adults pose outside the centre with sunlit hills in the background.",
     "tall": false
   },
   {
-    "src": "assets/img/gallery/peak-gallery-18.jpg",
-    "caption": "Paint and read",
-    "alt": "Paint and read \u2014 PEAK Foundation, Chakrata",
-    "tall": false
+    "src": "assets/img/gallery/online-class-stories.webp",
+    "thumbnail": "assets/img/gallery/thumbs/online-class-stories.webp",
+    "caption": "Sharing stories online",
+    "alt": "A presenter introduces a discussion about strengths and stories during a video call with the children.",
+    "tall": true,
+    "wide": true
   },
   {
-    "src": "assets/img/gallery/peak-gallery-19.jpg",
-    "caption": "Paint and read",
-    "alt": "Paint and read \u2014 PEAK Foundation, Chakrata",
-    "tall": false
-  },
-  {
-    "src": "assets/img/gallery/peak-gallery-20.jpg",
-    "caption": "Paint and read",
-    "alt": "Paint and read \u2014 PEAK Foundation, Chakrata",
-    "tall": false
-  },
-  {
-    "src": "assets/img/gallery/peak-gallery-21.jpg",
-    "caption": "Paint and read",
-    "alt": "Paint and read \u2014 PEAK Foundation, Chakrata",
-    "tall": false
-  },
-  {
-    "src": "assets/img/gallery/peak-gallery-22.jpg",
-    "caption": "Sessions at Chakrata Learning Centre",
-    "alt": "Sessions at Chakrata Learning Centre \u2014 PEAK Foundation, Chakrata",
-    "tall": false
-  },
-  {
-    "src": "assets/img/gallery/peak-gallery-23.jpg",
-    "caption": "Sessions at Chakrata Learning Centre",
-    "alt": "Sessions at Chakrata Learning Centre \u2014 PEAK Foundation, Chakrata",
-    "tall": false
-  },
-  {
-    "src": "assets/img/gallery/peak-gallery-24.jpg",
-    "caption": "Classes in the Panch",
-    "alt": "Classes in the Panch \u2014 PEAK Foundation, Chakrata",
-    "tall": false
-  },
-  {
-    "src": "assets/img/gallery/peak-gallery-25.jpg",
-    "caption": "Sessions at Chakrata Learning Centre",
-    "alt": "Sessions at Chakrata Learning Centre \u2014 PEAK Foundation, Chakrata",
-    "tall": false
-  },
-  {
-    "src": "assets/img/gallery/peak-gallery-26.jpg",
-    "caption": "Nature learning walk",
-    "alt": "Nature learning walk \u2014 PEAK Foundation, Chakrata",
-    "tall": false
+    "src": "assets/img/gallery/online-class-tribes-for-good.webp",
+    "thumbnail": "assets/img/gallery/thumbs/online-class-tribes-for-good.webp",
+    "caption": "Learning about Tribes for GOOD",
+    "alt": "A presenter shares a slide about Tribes for GOOD with children attending an online class.",
+    "tall": true,
+    "wide": true
   }
 ]
