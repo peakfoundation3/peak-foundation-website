@@ -124,12 +124,13 @@
         slice.forEach((item) => {
           const el = document.createElement(asLinks ? 'a' : 'div')
           el.className = 'gallery-item' + (item.tall ? ' g-tall' : '')
+          if (item.wide) el.classList.add('g-wide')
           if (asLinks) {
             el.href = 'memory-book.html'
           }
           if (item.caption) el.dataset.caption = item.caption
           const img = document.createElement('img')
-          img.src = item.src
+          img.src = item.thumbnail || item.src
           img.alt = item.alt || item.caption || ''
           img.loading = 'lazy'
           img.decoding = 'async'
